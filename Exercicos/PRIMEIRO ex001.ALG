@@ -1,0 +1,15 @@
+Algoritmo "primeiro"
+// Disciplina   : [Linguagem e Lógica de Programação]
+// Professor   : Antonio Carlos Nicolodi 
+// Descrição   : Aqui você descreve o que o programa faz! (função)
+// Autor(a)    : Nome do(a) aluno(a)
+// Data atual  : 12/6/2025
+Var
+// Seção de Declarações das variáveis 
+   msg: caractere
+Inicio
+// Seção de Comandos, procedimento, funções, operadores, etc... 
+   msg <- "Ola querida"
+   escreval(msg)
+   escreva("Voce e o amor da minha vida")
+Fimalgoritmo
